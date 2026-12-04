@@ -1,0 +1,1572 @@
+<!DOCTYPE html><html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Somatic &amp; Energy Bodywork Edinburgh | ARM</title><meta name="description" content="Explore mindful, non-sexual bodywork in Edinburgh and the Lothians, with flowing massage, gentle touch and breath awareness."><link rel="canonical" href="https://armactivemassage.co.uk/somatic-energy-bodywork.html"><meta name="robots" content="index,follow"><meta property="og:title" content="Somatic &amp; Energy Bodywork Edinburgh | ARM"><meta property="og:description" content="Explore mindful, non-sexual bodywork in Edinburgh and the Lothians, with flowing massage, gentle touch and breath awareness."><meta property="og:url" content="https://armactivemassage.co.uk/somatic-energy-bodywork.html"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Somatic & Energy Bodywork Edinburgh | ARM", "url": "https://armactivemassage.co.uk/somatic-energy-bodywork.html", "description": "Explore mindful, non-sexual bodywork in Edinburgh and the Lothians, with flowing massage, gentle touch and breath awareness.", "isPartOf": {"@id": "https://armactivemassage.co.uk/#website"}}</script><link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&amp;family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/><style>
+    /* ============================================
+       RESET & BASE
+    ============================================ */
+    *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+    :root {
+      --bg:        #090b0f;
+      --bg-alt:    #0f1319;
+      --bg-card:   #151b23;
+      --border:    rgba(255,255,255,0.08);
+      --text:      #edf2f7;
+      --text-mid:  #aab6c4;
+      --text-dim:  #718096;
+      --accent:    #4fa3ff;
+      --accent-dk: #2f7fd1;
+      --white:     #ffffff;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: 'Inter', sans-serif;
+      font-size: 15px;
+      line-height: 1.6;
+      font-weight: 300;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a { color: inherit; text-decoration: none; }
+    img { display: block; max-width: 100%; }
+
+    /* ============================================
+       TYPOGRAPHY HELPERS
+    ============================================ */
+    .eyebrow {
+      font-size: 10px;
+      letter-spacing: 4px;
+      text-transform: uppercase;
+      color: var(--accent);
+      font-family: 'Inter', sans-serif;
+      font-weight: 500;
+    }
+
+    .serif { font-family: 'Manrope', sans-serif; }
+
+    h1, h2, h3 {
+      font-family: 'Manrope', sans-serif;
+      font-weight: 300;
+    }
+
+    h1 { font-size: clamp(44px, 6vw, 72px); line-height: 1.0; }
+    h2 { font-size: clamp(32px, 4vw, 52px); line-height: 1.1; }
+    h3 { font-size: 22px; line-height: 1.2; }
+
+    em { font-style: normal; color: var(--accent); }
+
+    /* ============================================
+       NAV
+    ============================================ */
+    nav {
+      position: fixed;
+      top: 0; left: 0; right: 0;
+      z-index: 100;
+      background: rgba(13,13,13,0.96);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--border);
+      padding: 0 40px;
+      height: 64px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .nav-logo {
+      font-family: 'Manrope', sans-serif;
+      font-size: 18px;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      color: var(--white);
+      font-weight: 400;
+      flex-shrink: 0;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 28px;
+      list-style: none;
+      align-items: center;
+    }
+
+    .nav-links a {
+      font-size: 10px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: var(--text-dim);
+      transition: color 0.2s;
+      white-space: nowrap;
+    }
+
+    .nav-links a:hover { color: var(--text-mid); }
+
+    .nav- {
+      background: transparent;
+      border: 1px solid rgba(201,185,154,0.35);
+      color: var(--accent);
+      padding: 9px 22px;
+      font-size: 10px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      cursor: pointer;
+      font-family: 'Inter', sans-serif;
+      font-weight: 500;
+      transition: all 0.2s;
+      white-space: nowrap;
+    }
+
+    .nav-:hover {
+      background: var(--accent);
+      color: var(--bg);
+    }
+
+    /* Mobile nav toggle */
+    .nav-hamburger {
+      display: none;
+      flex-direction: column;
+      gap: 5px;
+      cursor: pointer;
+      padding: 4px;
+    }
+
+    .nav-hamburger span {
+      display: block;
+      width: 22px;
+      height: 1px;
+      background: var(--text-mid);
+      transition: all 0.3s;
+    }
+
+    .mobile-menu {
+      display: none;
+      position: fixed;
+      top: 64px; left: 0; right: 0;
+      background: rgba(13,13,13,0.98);
+      border-bottom: 1px solid var(--border);
+      padding: 24px 40px 32px;
+      z-index: 99;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    .mobile-menu a {
+      font-size: 12px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: var(--text-mid);
+    }
+
+    .mobile-menu.open { display: flex; }
+
+    /* ============================================
+       SECTIONS
+    ============================================ */
+    section { padding: 100px 80px; }
+
+    .section-inner { max-width: 1200px; margin: 0 auto; }
+
+    .divider {
+      width: 40px;
+      height: 1px;
+      background: var(--accent);
+      margin: 20px 0 32px;
+    }
+
+    /* ============================================
+       HERO
+    ============================================ */
+    #home {
+      padding: 0;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero-bg {
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(circle at 72% 34%, rgba(79,163,255,.13), transparent 28%), linear-gradient(150deg, #080a0d 0%, #0e1319 56%, #090b0f 100%);
+    }
+
+    .hero-bg::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(120deg, rgba(255,255,255,.02), transparent 40%);
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 2;
+      padding: 0 80px 100px;
+      max-width: 1200px;
+      margin: 0 auto;
+      width: 100%;
+      padding-top: 120px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 60px;
+      align-items: end;
+    }
+
+    .hero-left {}
+
+    .hero-eyebrow {
+      font-size: 10px;
+      letter-spacing: 5px;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 24px;
+      font-weight: 500;
+    }
+
+    .hero-h1 {
+      font-size: clamp(48px, 7vw, 82px);
+      line-height: 0.95;
+      color: var(--white);
+      margin-bottom: 28px;
+    }
+
+    .hero-quote {
+      font-family: 'Manrope', sans-serif;
+      font-size: 17px;
+      font-style: italic;
+      color: var(--text-mid);
+      margin-bottom: 48px;
+      max-width: 420px;
+      line-height: 1.5;
+    }
+
+    .hero-ctas {
+      display: flex;
+      gap: 20px;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+
+    .btn-primary {
+      background: var(--accent);
+      color: var(--bg);
+      padding: 14px 36px;
+      font-size: 10px;
+      letter-spacing: 2.5px;
+      text-transform: uppercase;
+      font-weight: 600;
+      font-family: 'Inter', sans-serif;
+      border: none;
+      cursor: pointer;
+      transition: background 0.2s;
+      display: inline-block;
+    }
+
+    .btn-primary:hover { background: var(--accent-dk); }
+
+    .btn-ghost {
+      font-size: 10px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: var(--text-dim);
+      border-bottom: 1px solid var(--text-dim);
+      padding-bottom: 2px;
+      transition: color 0.2s, border-color 0.2s;
+    }
+
+    .btn-ghost:hover { color: var(--text-mid); border-color: var(--text-mid); }
+
+    .btn-whatsapp {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      background: #1a7a35;
+      color: #fff;
+      padding: 14px 28px;
+      font-size: 10px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      font-weight: 600;
+      font-family: 'Inter', sans-serif;
+      transition: background 0.2s;
+    }
+
+    .btn-whatsapp:hover { background: #155e28; }
+
+    .btn-whatsapp svg { width: 16px; height: 16px; fill: #fff; }
+
+    .hero-right {
+      display: flex;
+      flex-direction: column;
+      gap: 1px;
+    }
+
+    .hero-pillar {
+      border-top: 1px solid var(--border);
+      padding: 24px 0;
+    }
+
+    .hero-pillar:last-child { border-bottom: 1px solid var(--border); }
+
+    .pillar-num {
+      font-size: 9px;
+      letter-spacing: 3px;
+      color: var(--accent);
+      margin-bottom: 8px;
+      font-weight: 500;
+    }
+
+    .pillar-title {
+      font-family: 'Manrope', sans-serif;
+      font-size: 20px;
+      font-weight: 400;
+      color: var(--white);
+      margin-bottom: 6px;
+    }
+
+    .pillar-desc {
+      font-size: 13px;
+      color: var(--text-dim);
+      line-height: 1.6;
+    }
+
+    /* ============================================
+       ABOUT
+    ============================================ */
+    #about {
+      border-top: 1px solid var(--border);
+      background: var(--bg-alt);
+    }
+
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 80px;
+      align-items: start;
+    }
+
+    .about-text h2 { margin-bottom: 24px; }
+
+    .about-text p {
+      font-size: 15px;
+      line-height: 1.8;
+      color: var(--text-mid);
+      margin-bottom: 20px;
+    }
+
+    .about-image {
+      position: relative;
+    }
+
+    .about-image img {
+      width: 100%;
+      aspect-ratio: 3/4;
+      object-fit: cover;
+      filter: grayscale(20%);
+    }
+
+    .about-image-label {
+      position: absolute;
+      bottom: 0; left: 0; right: 0;
+      background: linear-gradient(transparent, rgba(0,0,0,0.85));
+      padding: 40px 24px 24px;
+    }
+
+    .about-image-label .eyebrow { margin-bottom: 4px; }
+
+    .about-image-label .name {
+      font-family: 'Manrope', sans-serif;
+      font-size: 20px;
+      color: var(--white);
+    }
+
+    .about-specialisms {
+      margin-top: 32px;
+    }
+
+    .about-specialisms .eyebrow { margin-bottom: 16px; }
+
+    .specialism-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .specialism-list li {
+      font-size: 13px;
+      color: var(--text-mid);
+      padding-left: 16px;
+      position: relative;
+    }
+
+    .specialism-list li::before {
+      content: '—';
+      position: absolute;
+      left: 0;
+      color: var(--accent);
+      font-size: 11px;
+    }
+
+    /* ============================================
+       TREATMENTS
+    ============================================ */
+    #treatments {
+      border-top: 1px solid var(--border);
+    }
+
+    .treatments-header {
+      margin-bottom: 64px;
+      max-width: 600px;
+    }
+
+    .treatments-header h2 { margin-bottom: 16px; }
+
+    .treatments-header p {
+      font-size: 14px;
+      color: var(--text-dim);
+      line-height: 1.7;
+    }
+
+    .treatments-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1px;
+      background: var(--border);
+    }
+
+    .treatment-card {
+      background: var(--bg);
+      padding: 36px 32px;
+      transition: background 0.2s;
+    }
+
+    .treatment-card:hover { background: var(--bg-card); }
+
+    .t-num {
+      font-size: 9px;
+      letter-spacing: 3px;
+      color: var(--accent);
+      margin-bottom: 14px;
+      font-weight: 500;
+    }
+
+    .t-name {
+      font-family: 'Manrope', sans-serif;
+      font-size: 22px;
+      font-weight: 400;
+      color: var(--white);
+      margin-bottom: 12px;
+    }
+
+    .t-desc {
+      font-size: 13px;
+      color: var(--text-dim);
+      line-height: 1.65;
+    }
+
+    .treatment-link {
+      display: inline-block;
+      margin-top: 16px;
+      padding-bottom: 2px;
+      border-bottom: 1px solid rgba(201,185,154,0.35);
+      color: var(--accent);
+      font-size: 9px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      font-weight: 500;
+      transition: border-color 0.2s, color 0.2s;
+    }
+
+    .treatment-link:hover {
+      color: var(--white);
+      border-color: var(--accent);
+    }
+
+    /* ============================================
+       OILS
+    ============================================ */
+    .oils-section {
+      border-top: 1px solid var(--border);
+      background: var(--bg-alt);
+      padding: 80px;
+    }
+
+    .oils-grid {
+      display: grid;
+      grid-template-columns: 1fr 2fr;
+      gap: 80px;
+      align-items: start;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .oils-intro h2 { margin-bottom: 16px; }
+
+    .oils-intro p {
+      font-size: 14px;
+      color: var(--text-dim);
+      line-height: 1.7;
+    }
+
+    .oils-cards {
+      display: flex;
+      flex-direction: column;
+      gap: 1px;
+      background: var(--border);
+    }
+
+    .oil-card {
+      background: var(--bg);
+      padding: 32px;
+    }
+
+    .oil-tag {
+      display: inline-block;
+      font-size: 9px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: var(--accent);
+      border: 1px solid rgba(201,185,154,0.3);
+      padding: 4px 10px;
+      margin-bottom: 14px;
+      font-weight: 500;
+    }
+
+    .oil-name {
+      font-family: 'Manrope', sans-serif;
+      font-size: 20px;
+      color: var(--white);
+      margin-bottom: 10px;
+    }
+
+    .oil-desc {
+      font-size: 13px;
+      color: var(--text-dim);
+      line-height: 1.65;
+    }
+
+    /* ============================================
+       PRICING
+    ============================================ */
+    #prices {
+      border-top: 1px solid var(--border);
+    }
+
+    .pricing-header {
+      margin-bottom: 64px;
+      max-width: 500px;
+    }
+
+    .pricing-header h2 { margin-bottom: 8px; }
+
+    .pricing-header p {
+      font-size: 13px;
+      color: var(--text-dim);
+    }
+
+    .pricing-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1px;
+      background: var(--border);
+      margin-bottom: 1px;
+    }
+
+    .price-block {
+      background: var(--bg);
+      padding: 40px 36px;
+    }
+
+    .price-block.featured {
+      background: var(--bg-card);
+      box-shadow: inset 0 2px 0 rgba(201,185,154,0.55);
+    }
+
+    .price-row.popular {
+      margin: 0 -12px;
+      padding: 14px 12px;
+      background: rgba(201,185,154,0.07);
+      border-bottom-color: rgba(201,185,154,0.18);
+    }
+
+    .popular-tag {
+      display: inline-block;
+      margin-left: 8px;
+      padding: 3px 7px;
+      border: 1px solid rgba(201,185,154,0.35);
+      color: var(--accent);
+      font-size: 8px;
+      line-height: 1;
+      letter-spacing: 1.4px;
+      text-transform: uppercase;
+      font-weight: 500;
+      vertical-align: middle;
+      white-space: nowrap;
+    }
+
+    .price-cat {
+      font-size: 9px;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 24px;
+      font-weight: 500;
+    }
+
+    .price-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      padding: 12px 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .price-row:first-of-type { border-top: 1px solid var(--border); }
+
+    .price-label {
+      font-size: 13px;
+      color: var(--text-mid);
+    }
+
+    .price-amount {
+      font-family: 'Manrope', sans-serif;
+      font-size: 24px;
+      color: var(--white);
+    }
+
+    .mobile-note {
+      background: var(--bg-card);
+      padding: 40px 36px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 40px;
+      align-items: center;
+    }
+
+    .mobile-note p {
+      font-size: 13px;
+      color: var(--text-dim);
+      line-height: 1.7;
+    }
+
+    /* ============================================
+       LOCATION
+    ============================================ */
+    #mobile {
+      border-top: 1px solid var(--border);
+      background: var(--bg-alt);
+    }
+
+    .location-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 80px;
+      align-items: start;
+    }
+
+    .location-text h2 { margin-bottom: 16px; }
+
+    .location-text > p {
+      font-size: 15px;
+      color: var(--text-mid);
+      line-height: 1.8;
+      margin-bottom: 40px;
+    }
+
+    .location-points {
+      display: flex;
+      flex-direction: column;
+      gap: 1px;
+      background: var(--border);
+    }
+
+    .location-point {
+      background: var(--bg-alt);
+      padding: 24px 28px;
+      display: flex;
+      gap: 20px;
+      align-items: flex-start;
+    }
+
+    .lp-num {
+      font-size: 9px;
+      letter-spacing: 2px;
+      color: var(--accent);
+      flex-shrink: 0;
+      margin-top: 4px;
+      font-weight: 500;
+    }
+
+    .lp-title {
+      font-family: 'Manrope', sans-serif;
+      font-size: 18px;
+      color: var(--white);
+      margin-bottom: 4px;
+    }
+
+    .lp-desc {
+      font-size: 12px;
+      color: var(--text-dim);
+      line-height: 1.6;
+    }
+
+    .location-map-placeholder {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      aspect-ratio: 4/3;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .location-map-placeholder .eyebrow { text-align: center; }
+
+    .location-map-placeholder address {
+      font-style: normal;
+      font-family: 'Manrope', sans-serif;
+      font-size: 22px;
+      color: var(--white);
+      text-align: center;
+      line-height: 1.4;
+    }
+
+
+    /* ============================================
+       FAQ
+    ============================================ */
+    #faq {
+      border-top: 1px solid var(--border);
+    }
+
+    .faq-header { margin-bottom: 60px; }
+
+    .faq-header h2 { margin-bottom: 8px; }
+
+    .faq-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1px;
+      background: var(--border);
+    }
+
+    .faq-item {
+      background: var(--bg);
+      padding: 36px 32px;
+    }
+
+    .faq-q {
+      font-family: 'Manrope', sans-serif;
+      font-size: 19px;
+      color: var(--white);
+      margin-bottom: 14px;
+      font-weight: 400;
+      line-height: 1.3;
+    }
+
+    .faq-a {
+      font-size: 13px;
+      color: var(--text-dim);
+      line-height: 1.7;
+    }
+
+    /* ============================================
+       GALLERY
+    ============================================ */
+    #gallery {
+      border-top: 1px solid var(--border);
+      background: var(--bg-alt);
+    }
+
+    .gallery-header { margin-bottom: 48px; }
+
+    .gallery-header h2 { margin-bottom: 8px; }
+
+    .gallery-header p {
+      font-size: 13px;
+      color: var(--text-dim);
+    }
+
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 1px;
+      background: var(--border);
+    }
+
+    .gallery-item {
+      position: relative;
+      overflow: hidden;
+      aspect-ratio: 3/4;
+      background: var(--bg-card);
+    }
+
+    .gallery-item img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.4s ease;
+      filter: grayscale(15%);
+    }
+
+    .gallery-item:hover img { transform: scale(1.04); }
+
+    .gallery-label {
+      position: absolute;
+      bottom: 0; left: 0; right: 0;
+      background: linear-gradient(transparent, rgba(0,0,0,0.8));
+      padding: 32px 16px 14px;
+      font-size: 10px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: var(--accent);
+      font-weight: 500;
+    }
+
+    /* ============================================
+       CONTACT
+    ============================================ */
+    #contact {
+      border-top: 1px solid var(--border);
+    }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 80px;
+      align-items: start;
+    }
+
+    .contact-left h2 { margin-bottom: 20px; }
+
+    .contact-left > p {
+      font-size: 14px;
+      color: var(--text-mid);
+      line-height: 1.8;
+      margin-bottom: 40px;
+    }
+
+    .contact-details {
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+    }
+
+    .contact-detail {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .cd-label {
+      font-size: 9px;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      color: var(--accent);
+      font-weight: 500;
+    }
+
+    .cd-value {
+      font-family: 'Manrope', sans-serif;
+      font-size: 20px;
+      color: var(--white);
+    }
+
+    .wa-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      background: #1a7a35;
+      color: #fff;
+      padding: 14px 28px;
+      font-size: 10px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      font-weight: 600;
+      font-family: 'Inter', sans-serif;
+      margin-top: 8px;
+      transition: background 0.2s;
+    }
+
+    .wa-btn:hover { background: #155e28; }
+
+    .wa-btn svg { width: 16px; height: 16px; fill: #fff; }
+
+    /* Form */
+    .contact-form {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    .form-field {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .form-field label {
+      font-size: 9px;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      color: var(--text-dim);
+      font-weight: 500;
+    }
+
+    .form-field input,
+    .form-field select,
+    .form-field textarea {
+      background: transparent;
+      border: none;
+      border-bottom: 1px solid var(--border);
+      padding: 12px 0;
+      color: var(--text);
+      font-family: 'Inter', sans-serif;
+      font-size: 14px;
+      font-weight: 300;
+      outline: none;
+      transition: border-color 0.2s;
+      width: 100%;
+      -webkit-appearance: none;
+    }
+
+    .form-field select { cursor: pointer; }
+
+    .form-field select option { background: #1a1a1a; color: var(--text); }
+
+    .form-field input::placeholder,
+    .form-field textarea::placeholder { color: var(--text-dim); }
+
+    .form-field input:focus,
+    .form-field select:focus,
+    .form-field textarea:focus { border-color: var(--accent); }
+
+    .form-field textarea { resize: vertical; min-height: 90px; }
+
+    .form-submit {
+      background: var(--accent);
+      color: var(--bg);
+      border: none;
+      padding: 14px 36px;
+      font-size: 10px;
+      letter-spacing: 2.5px;
+      text-transform: uppercase;
+      font-weight: 600;
+      font-family: 'Inter', sans-serif;
+      cursor: pointer;
+      align-self: flex-start;
+      transition: background 0.2s;
+    }
+
+    .form-submit:hover { background: var(--accent-dk); }
+
+    /* ============================================
+       FOOTER
+    ============================================ */
+    footer {
+      border-top: 1px solid var(--border);
+      background: var(--bg-alt);
+      padding: 48px 80px;
+    }
+
+    .footer-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 40px;
+      flex-wrap: wrap;
+    }
+
+    .footer-brand {}
+
+    .footer-logo {
+      font-family: 'Manrope', sans-serif;
+      font-size: 18px;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      color: var(--white);
+      margin-bottom: 6px;
+    }
+
+    .footer-tagline {
+      font-size: 10px;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      color: var(--text-dim);
+    }
+
+    .footer-mid {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      text-align: center;
+    }
+
+    .footer-mid p {
+      font-size: 12px;
+      color: var(--text-dim);
+    }
+
+    .footer-mid a {
+      color: var(--accent);
+    }
+
+    .footer-social {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+    }
+
+    .footer-social-label {
+      font-size: 9px;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      color: var(--text-dim);
+    }
+
+    .social-icon {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 38px;
+      height: 38px;
+      border: 1px solid var(--border);
+      transition: all 0.2s;
+    }
+
+    .social-icon:hover {
+      border-color: var(--accent);
+      background: rgba(201,185,154,0.06);
+    }
+
+    .social-icon svg {
+      width: 16px;
+      height: 16px;
+      fill: var(--text-mid);
+      transition: fill 0.2s;
+    }
+
+    .social-icon:hover svg { fill: var(--accent); }
+
+    .footer-copy {
+      border-top: 1px solid var(--border);
+      margin-top: 32px;
+      padding-top: 24px;
+      text-align: center;
+      font-size: 11px;
+      color: var(--text-dim);
+      max-width: 1200px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    /* ============================================
+       SCROLL INDICATOR
+    ============================================ */
+    .scroll-indicator {
+      position: relative;
+      z-index: 2;
+      padding: 0 80px 32px;
+      max-width: 1200px;
+      margin: 0 auto;
+      width: 100%;
+    }
+
+    .scroll-indicator span {
+      font-size: 9px;
+      letter-spacing: 4px;
+      text-transform: uppercase;
+      color: var(--text-dim);
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .scroll-indicator span::before {
+      content: '';
+      display: block;
+      width: 32px;
+      height: 1px;
+      background: var(--text-dim);
+    }
+
+    /* ============================================
+       RESPONSIVE
+    ============================================ */
+    @media (max-width: 1024px) {
+      section { padding: 80px 48px; }
+      .hero-content { padding: 120px 48px 80px; gap: 40px; }
+      .scroll-indicator { padding: 0 48px 32px; }
+      footer { padding: 48px; }
+      .oils-section { padding: 80px 48px; }
+
+      .treatments-grid { grid-template-columns: repeat(2, 1fr); }
+      .gallery-grid { grid-template-columns: repeat(3, 1fr); }
+    }
+
+    @media (max-width: 768px) {
+      section { padding: 64px 24px; }
+      .hero-content { padding: 100px 24px 64px; grid-template-columns: 1fr; gap: 48px; }
+      .scroll-indicator { padding: 0 24px 24px; }
+      footer { padding: 40px 24px; }
+      .oils-section { padding: 64px 24px; }
+
+      nav { padding: 0 24px; }
+      .nav-links, .nav- { display: none; }
+      .nav-hamburger { display: flex; }
+
+      .about-grid { grid-template-columns: 1fr; gap: 48px; }
+      .treatments-grid { grid-template-columns: 1fr; }
+      .pricing-grid { grid-template-columns: 1fr; }
+      .location-grid { grid-template-columns: 1fr; gap: 48px; }
+      .faq-grid { grid-template-columns: 1fr; }
+      .gallery-grid { grid-template-columns: repeat(2, 1fr); }
+      .contact-grid { grid-template-columns: 1fr; gap: 48px; }
+      .footer-inner { flex-direction: column; align-items: flex-start; gap: 32px; }
+      .footer-mid { text-align: left; }
+      .oils-grid { grid-template-columns: 1fr; gap: 40px; }
+      .mobile-note { grid-template-columns: 1fr; gap: 24px; }
+
+      .hero-h1 { font-size: 52px; }
+      h2 { font-size: 36px; }
+    }
+
+    @media (max-width: 480px) {
+      .gallery-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+  
+    .hero-h1 { text-transform: uppercase; font-weight: 800; letter-spacing: -0.045em; }
+    .nav-logo { font-family: 'Manrope', sans-serif; font-weight: 800; letter-spacing: 2px; }
+    .nav-logo::first-letter { color: var(--accent); }
+    .t-name, .pillar-title, .price-amount, .lp-title, .faq-q, .cd-value, .footer-logo { font-family: 'Manrope', sans-serif; }
+    .treatment-card, .price-block, .location-point, .faq-item, .oil-card { border-radius: 2px; }
+    .btn-primary, .form-submit { box-shadow: 0 10px 30px rgba(79,163,255,.12); }
+    .hero-right { border-left: 1px solid var(--border); padding-left: 36px; }
+    @media (max-width:768px){ .hero-right { border-left:0; padding-left:0; } }
+
+
+
+    /* ARM v2 — photographic treatment system */
+    .hero-right { gap: 0; }
+    .hero-photo { position:relative; height:390px; overflow:hidden; border:1px solid var(--border); background:#111; margin-bottom:20px; }
+    .hero-photo img { width:100%; height:100%; object-fit:cover; object-position:50% 18%; filter:grayscale(100%) contrast(1.04); }
+    .hero-photo::after { content:''; position:absolute; inset:0; background:linear-gradient(180deg,rgba(6,11,16,.02),rgba(6,11,16,.18) 56%,rgba(6,11,16,.82)); pointer-events:none; }
+    .hero-photo-mark { position:absolute; left:22px; bottom:18px; z-index:2; font-family:'Manrope',sans-serif; font-size:10px; font-weight:700; letter-spacing:2.4px; text-transform:uppercase; color:var(--white); }
+    .hero-photo-mark span { color:var(--accent); }
+    .treatment-card.has-photo { padding:0; overflow:hidden; }
+    .treatment-photo { height:205px; overflow:hidden; position:relative; background:#0b0d10; border-bottom:1px solid var(--border); }
+    .treatment-photo img { width:100%; height:100%; object-fit:cover; display:block; filter:grayscale(100%) contrast(1.05); transition:transform .45s ease,filter .35s ease; }
+    .treatment-card.has-photo:hover .treatment-photo img { transform:scale(1.035); filter:grayscale(100%) contrast(1.1); }
+    .treatment-photo::after { content:''; position:absolute; inset:0; background:linear-gradient(180deg,transparent 55%,rgba(6,11,16,.36)); pointer-events:none; }
+    .treatment-body { padding:30px 30px 34px; }
+    .treatment-card.has-photo .t-num { margin-bottom:12px; }
+    .about-image img { filter:grayscale(100%) contrast(1.02); object-position:50% 18%; }
+
+    .about-grid { grid-template-columns: 1fr; max-width: 860px; }
+    .about-text { max-width: 860px; }
+    .hero-photo img { object-position:50% 8%; }
+    @media (max-width:768px){ .hero-photo img{ object-position:50% 10%; } }
+    .about-grid { grid-template-columns: 1fr; max-width: 860px; }
+    .about-image { display:none; }
+    .hero-photo { height: 360px; }
+    .hero-photo img { object-position:50% 8%; }
+    @media (max-width:768px){ .hero-photo{height:400px}.hero-photo img{object-position:50% 10%}.treatment-photo{height:230px} }
+    @media (max-width:480px){ .hero-photo{height:320px} }
+
+
+    /* ============================================
+       ARM gallery/photo refinements
+       ============================================ */
+    .hero-photo {
+      background:
+        radial-gradient(circle at 55% 28%, rgba(79,163,255,.10), transparent 36%),
+        #070a0e;
+      border-color: rgba(79,163,255,.16);
+    }
+
+    .hero-photo img {
+      filter: grayscale(18%) brightness(.82) contrast(1.08);
+      object-position: 50% 7%;
+    }
+
+    .hero-photo::after {
+      background:
+        linear-gradient(90deg, rgba(5,8,12,.18), transparent 34%, transparent 70%, rgba(5,8,12,.34)),
+        linear-gradient(180deg, rgba(5,8,12,.04), rgba(5,8,12,.10) 48%, rgba(5,8,12,.88));
+    }
+
+    .treatment-photo img {
+      filter: grayscale(100%) contrast(1.08) brightness(.88);
+    }
+
+    .treatment-card:nth-child(9) .treatment-photo img {
+      object-position: 34% 45%;
+      transform: scale(1.03);
+      filter: grayscale(100%) contrast(1.20) brightness(.78);
+    }
+
+    .aloe-photo img {
+      object-position: 56% 52%;
+      filter: grayscale(30%) contrast(1.10) brightness(.84);
+    }
+
+    .gallery-item img {
+      filter: grayscale(100%) contrast(1.07) brightness(.86);
+    }
+
+    .gallery-item:nth-child(6) img {
+      object-position: 32% 45%;
+      transform: scale(1.04);
+      filter: grayscale(100%) contrast(1.22) brightness(.76);
+    }
+
+    .gallery-item:nth-child(8) img {
+      object-position: 55% 50%;
+      filter: grayscale(28%) contrast(1.08) brightness(.85);
+    }
+
+    .gallery-item:hover img {
+      transform: scale(1.045);
+      filter: grayscale(70%) contrast(1.08) brightness(.94);
+    }
+
+    .gallery-item:nth-child(6):hover img {
+      transform: scale(1.075);
+    }
+
+
+    /* ============================================
+       TREATMENTS — aligned card layout
+       ============================================ */
+    .treatments-grid-unified {
+      display: grid;
+      grid-template-columns: repeat(6, minmax(0, 1fr));
+      gap: 1px;
+      background: var(--border);
+      align-items: stretch;
+    }
+
+    .treatments-grid-unified .treatment-card-unified {
+      grid-column: span 2;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      min-width: 0;
+      height: 100%;
+      background: #0a0d11;
+      overflow: hidden;
+    }
+
+    /* Last two cards form a balanced 50/50 final row instead of leaving a blank third panel. */
+    .treatments-grid-unified .treatment-card-unified:nth-last-child(2),
+    .treatments-grid-unified .treatment-card-unified:last-child {
+      grid-column: span 3;
+    }
+
+    .treatments-grid-unified .treatment-photo {
+      height: 220px;
+      flex: 0 0 220px;
+      overflow: hidden;
+      position: relative;
+      background: #070a0d;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .treatments-grid-unified .treatment-photo img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      filter: grayscale(100%) contrast(1.08) brightness(.86);
+      transition: transform .4s ease, filter .3s ease;
+    }
+
+    .treatments-grid-unified .treatment-photo::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, transparent 55%, rgba(5,8,12,.40));
+      pointer-events: none;
+    }
+
+    .treatments-grid-unified .treatment-body {
+      padding: 28px 30px 32px;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      min-height: 280px;
+    }
+
+    .treatments-grid-unified .t-num {
+      margin-bottom: 12px;
+    }
+
+    .treatments-grid-unified .t-desc {
+      flex: 1;
+    }
+
+    .treatments-grid-unified .treatment-link {
+      margin-top: 18px;
+      align-self: flex-start;
+    }
+
+    .treatments-grid-unified .treatment-card-unified:hover {
+      background: #0e141b;
+    }
+
+    .treatments-grid-unified .treatment-card-unified:hover .treatment-photo img {
+      transform: scale(1.035);
+      filter: grayscale(72%) contrast(1.08) brightness(.94);
+    }
+
+    .treatments-grid-unified .treatment-card-shiatsu .treatment-photo img {
+      object-position: 50% 46%;
+      filter: grayscale(100%) contrast(1.18) brightness(.80);
+    }
+
+    .treatments-grid-unified .treatment-card-aloe .treatment-photo img {
+      object-position: 55% 52%;
+      filter: grayscale(25%) contrast(1.08) brightness(.84);
+    }
+
+    @media (max-width: 1024px) {
+      .treatments-grid-unified {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+      .treatments-grid-unified .treatment-card-unified,
+      .treatments-grid-unified .treatment-card-unified:nth-last-child(2) {
+        grid-column: span 1;
+      }
+      .treatments-grid-unified .treatment-card-unified:last-child {
+        grid-column: span 2;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .treatments-grid-unified {
+        grid-template-columns: 1fr;
+      }
+      .treatments-grid-unified .treatment-card-unified,
+      .treatments-grid-unified .treatment-card-unified:nth-last-child(2),
+      .treatments-grid-unified .treatment-card-unified:last-child {
+        grid-column: span 1;
+      }
+      .treatments-grid-unified .treatment-photo {
+        height: 230px;
+        flex-basis: 230px;
+      }
+      .treatments-grid-unified .treatment-body {
+        min-height: 0;
+      }
+    }
+
+
+    /* ============================================
+       Tiny treatment tweaks
+       ============================================ */
+    .treatments-grid-unified .treatment-card-unified:nth-child(4) .treatment-photo img {
+      object-position: 50% 45%;
+      filter: grayscale(100%) contrast(1.12) brightness(.88);
+    }
+
+    .treatments-grid-unified .treatment-card-unified:nth-child(10) .treatment-photo img {
+      object-position: 54% 50%;
+      filter: grayscale(10%) contrast(1.08) brightness(.88);
+    }
+
+
+    /* Sports massage image refinement */
+    .treatments-grid-unified .treatment-card-unified:nth-child(4) .treatment-photo img {
+      object-position: 50% 46%;
+      filter: grayscale(100%) contrast(1.12) brightness(.90);
+    }
+
+
+    /* Tailor made massage image refinement */
+    .treatments-grid-unified .treatment-card-unified:nth-child(3) .treatment-photo img {
+      object-position: 48% 50%;
+      filter: grayscale(100%) contrast(1.08) brightness(.88);
+    }
+
+
+    /* Tailor made massage image: massage table with subtle candles */
+    .treatments-grid-unified .treatment-card-unified:nth-child(3) .treatment-photo img {
+      object-position: 50% 52%;
+      filter: grayscale(28%) contrast(1.06) brightness(.84);
+    }
+
+
+    /* Tailor Made image darker */
+    .treatments-grid-unified .treatment-card-unified:nth-child(3) .treatment-photo img {
+      object-position: 50% 52%;
+      filter: grayscale(42%) contrast(1.08) brightness(.68);
+    }
+
+
+    /* Rebalance remaining 10 treatments */
+    .treatments-grid-unified .treatment-card-unified {
+      grid-column: span 2 !important;
+    }
+
+    .treatments-grid-unified .treatment-card-unified:nth-last-child(-n+4) {
+      grid-column: span 3 !important;
+    }
+
+    .pricing-grid {
+      grid-template-columns: repeat(2, 1fr) !important;
+    }
+
+    @media (max-width: 1024px) {
+      .treatments-grid-unified .treatment-card-unified,
+      .treatments-grid-unified .treatment-card-unified:nth-last-child(-n+4) {
+        grid-column: span 1 !important;
+      }
+      .pricing-grid {
+        grid-template-columns: repeat(2, 1fr) !important;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .pricing-grid {
+        grid-template-columns: 1fr !important;
+      }
+    }
+
+
+    /* Tailor Made Massage image in monochrome */
+    .treatments-grid-unified .treatment-card-unified:nth-child(3) .treatment-photo img {
+      object-position: 50% 52%;
+      filter: grayscale(100%) contrast(1.08) brightness(.82);
+    }
+
+
+    .hero-brand-panel{
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      text-align:center;
+      min-height:360px;
+      background:
+        radial-gradient(circle at 50% 35%, rgba(79,163,255,.18), transparent 34%),
+        linear-gradient(145deg,#090d12,#101821 62%,#0a0e13);
+    }
+    .hero-brand-inner{ padding:40px; }
+    .hero-brand-kicker{
+      font-family:'Manrope',sans-serif;
+      font-size:clamp(54px,8vw,94px);
+      font-weight:800;
+      letter-spacing:.12em;
+      color:#fff;
+      line-height:1;
+      margin-bottom:12px;
+    }
+    .hero-brand-title{
+      color:var(--accent);
+      font-size:14px;
+      letter-spacing:4px;
+      text-transform:uppercase;
+      font-weight:600;
+      margin-bottom:20px;
+    }
+    .hero-brand-copy{
+      color:var(--text-mid);
+      font-size:12px;
+      letter-spacing:2px;
+      text-transform:uppercase;
+      line-height:1.8;
+    }
+
+
+
+    /* ============================================
+       MOBILE NAV — keep header inside phone screen
+       ============================================ */
+    @media (max-width: 768px) {
+      nav {
+        padding: 0 20px;
+        gap: 16px;
+      }
+
+      /* The full desktop brand is too wide for a phone.
+         Keep ARM visible and hide the long descriptor on mobile only. */
+      .nav-logo {
+        min-width: 0;
+        max-width: calc(100% - 48px);
+        flex: 1 1 auto;
+        white-space: nowrap;
+        overflow: hidden;
+        font-size: 18px;
+      }
+
+      .nav-logo span {
+        display: none;
+      }
+
+      .nav-hamburger {
+        display: flex;
+        flex: 0 0 auto;
+        margin-left: auto;
+      }
+
+      .mobile-menu {
+        padding: 24px 24px 32px;
+      }
+    }
+
+
+
+    /* ============================================
+       MOBILE VISIBLE TABS
+       Keep the main page links on-screen on phones.
+       ============================================ */
+    .mobile-tabbar { display: none; }
+
+    @media (max-width: 768px) {
+      /* Keep the compact ARM brand inside the screen */
+      .nav-logo span { display: none !important; }
+      .nav-logo { max-width: calc(100% - 20px); overflow: hidden; white-space: nowrap; }
+
+      /* The visible tab strip replaces the hidden/off-screen desktop links */
+      .nav-links, .nav-, .nav-hamburger, .mobile-menu { display: none !important; }
+      .mobile-tabbar {
+        position: fixed;
+        display: flex;
+        top: 64px;
+        left: 0;
+        right: 0;
+        height: 44px;
+        z-index: 99;
+        align-items: center;
+        gap: 18px;
+        padding: 0 18px;
+        overflow-x: auto;
+        overflow-y: hidden;
+        white-space: nowrap;
+        -webkit-overflow-scrolling: touch;
+        scrollbar-width: none;
+        background: rgba(13,13,13,.98);
+        border-bottom: 1px solid var(--border);
+      }
+      .mobile-tabbar::-webkit-scrollbar { display: none; }
+      .mobile-tabbar a {
+        flex: 0 0 auto;
+        font-size: 10px;
+        letter-spacing: 1.45px;
+        text-transform: uppercase;
+        color: var(--text-mid);
+      }
+      .mobile-tabbar a:last-child { color: var(--accent); }
+      section { scroll-margin-top: 118px; }
+      #home { padding-top: 44px; }
+    }
+
+
+.bodywork-copy{max-width:760px} .bodywork-copy p{color:var(--text-mid);margin:18px 0;line-height:1.85} .bodywork-copy h2{margin-top:42px;font-size:30px} .bodywork-copy h1{font-weight:700;font-size:clamp(38px,6vw,68px)} .bodywork-copy .hero-ctas{margin-top:28px} .bodywork-intro{padding-top:125px;background:radial-gradient(ellipse at top right,#152537,transparent 65%)} .bodywork-back{font-size:12px;color:var(--accent)} </style></head><body><nav><a class="nav-logo" href="index.html">ARM <span>Active Recovery</span></a><a class="bodywork-back" href="index.html">Back to website</a></nav><main><section class="bodywork-intro"><div class="section-inner bodywork-copy"><p class="eyebrow">Mindful touch · Body awareness · Relaxation</p><div class="divider"></div><h1>Somatic &amp; Energy <em>Bodywork</em></h1><p>A different kind of massage. Less focus on muscular performance, more attention to the experience of touch, movement and stillness.</p><p>This unhurried approach combines gentle, flowing massage with awareness of natural breathing and physical sensations, allowing you to slow down and enjoy time for yourself.</p><div class="hero-ctas"><a class="btn-primary" href="index.html#contact">Enquire about a session</a><a class="btn-ghost" href="index.html#treatments">Explore other treatments</a></div><h2>What to expect</h2><p>Slow rhythmic movements, comfortable pressure and moments of stillness. Your preferences, comfort and areas of focus are discussed before the session begins.</p><h2>Comfort, privacy and respect</h2><p>This is professional, non-sexual bodywork. Appropriate draping and agreed boundaries are maintained throughout. You may change or stop the treatment at any time.</p><p>The focus is relaxation and body awareness, not medical treatment, trauma therapy or claims of energy healing.</p><h2>Edinburgh &amp; mobile appointments</h2><p>Enquire about availability in South Side Edinburgh and mobile appointments across Edinburgh, Midlothian and West Lothian. Session length and price can be agreed before booking.</p><a class="btn-primary" href="https://wa.me/447404891853?text=Hello%2C%20I%20would%20like%20to%20enquire%20about%20Somatic%20and%20Energy%20Bodywork.">Enquire via WhatsApp</a></div></section></main><footer><div class="footer-inner"><div class="footer-logo">ARM Active Recovery Massage</div><a href="index.html">Return to homepage</a></div></footer></body></html>
