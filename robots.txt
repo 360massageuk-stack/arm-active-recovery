@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://armactivemassage.co.uk/sitemap.xml
