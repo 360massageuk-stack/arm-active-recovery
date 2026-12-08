@@ -1693,6 +1693,24 @@
       #home { padding-top: 44px; }
     }
 
+
+    /* Somatic gallery: retain the original monochrome images and framing. */
+    .somatic-gallery-row {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      margin-top: 1px;
+    }
+    .somatic-gallery-row .gallery-item { display: block; aspect-ratio: auto; }
+    .somatic-gallery-row .gallery-item img,
+    .somatic-gallery-row .gallery-item:hover img {
+      width: 100%; height: auto; object-fit: contain;
+      filter: none; transform: none;
+    }
+    .somatic-gallery-row .gallery-item:focus-visible {
+      outline: 2px solid var(--accent); outline-offset: -2px;
+    }
+    @media (max-width: 480px) {
+      .somatic-gallery-row { grid-template-columns: 1fr; }
+    }
 </style>
 </head>
 <body>
@@ -2160,6 +2178,16 @@
 <img alt="Coconut Oil Massage at ARM Active Recovery Massage Edinburgh" src="coconut-oil-massage-at-arm-active-recovery-massa-06a60701fe79.jpg"/>
 <div class="gallery-label">Coconut Oil Massage</div>
 </div>
+</div>
+<div class="gallery-grid somatic-gallery-row">
+<a class="gallery-item" href="somatic-energy-bodywork.html" aria-label="Explore Somatic and Energy Bodywork">
+<img alt="Somatic bodywork with gentle abdominal massage and towel draping" src="ARM-monochrome-01.jpg" width="1536" height="1025" loading="lazy" decoding="async"/>
+<div class="gallery-label">Somatic &amp; Energy Bodywork</div>
+</a>
+<a class="gallery-item" href="somatic-energy-bodywork.html" aria-label="Explore Somatic and Energy Bodywork and gentle movement">
+<img alt="Assisted leg movement during a professional bodywork session" src="ARM-monochrome-06.jpg" width="1536" height="1024" loading="lazy" decoding="async"/>
+<div class="gallery-label">Somatic Bodywork &amp; Movement</div>
+</a>
 </div>
 </div>
 </section>
